@@ -1,0 +1,1 @@
+A Python data visualization project that explores the relationship between video length and viewership metrics for TEDx Talks YouTube channel. This analysis reveals how different duration categories (short, medium, long, and very long talks) impact audience engagement and view counts, providing insights for content optimization and audience retention strategies.
